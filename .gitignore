@@ -1,0 +1,17 @@
+# LaTeX build files
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.run.xml
+*.synctex.gz
+*.toc
+*.xdv
+
+# Georgia and Aptos are licensed Microsoft fonts; each user adds their own copies
+fonts/*.ttf
+fonts/*.otf

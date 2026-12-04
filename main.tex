@@ -1,0 +1,335 @@
+% !TEX program = xelatex
+% INCOSE IS paper -- example for the modified INCOSE IS LaTeX template
+% Based on the INCOSE International Symposium LaTeX/Overleaf template
+% (INCOSE-IS_Overleaf_US-Letter_2027.zip, incose.org/templates-and-permissions/).
+% Changes: Copyright (c) 2026 Hasan Sinan Bank
+% Colorado State University, Fort Collins, CO, USA
+% Contact: sinan.bank@colostate.edu
+%
+% Compile with:  latexmk          (XeLaTeX + biber, see latexmkrc)
+%           or:  xelatex main && biber main && xelatex main && xelatex main
+% Overleaf: Menu > Compiler > XeLaTeX (biber runs automatically).
+\documentclass{incoseis}
+
+% Short title shown left-aligned in the footer, e.g. an abbreviated title.
+% The Word template shows "[TITLE]" as a placeholder here -- replace it.
+\shorttitle{[TITLE]}
+
+% References: APA 7 via biblatex-apa + biber (Overleaf runs biber itself).
+% Put entries in references.bib, cite with \textcite{key} -> Author (Year)
+% or \parencite{key} -> (Author, Year); \printincosereferences at the end
+% lists only the cited works, sorted and formatted.
+\addbibresource{references.bib}
+
+\begin{document}
+
+%% --------------------------------------------------------------------------
+%% First page: Title / Subtitle placeholders, exactly as the Word template
+%% shows them. Author names/affiliations go ONLY on the separate cover page
+%% -- do not add them here.
+%% --------------------------------------------------------------------------
+{\headingfontextrabold\fontsize{28}{34}\selectfont Title:\par}
+{\headingfont\fontsize{18}{22}\selectfont Subtitle (if applicable):\par}
+\vspace{2em}
+\noindent Author list (only to be added after blind review):\\
+
+Paper number:
+
+\vspace{2em}
+\noindent Copyright statement: Copyright \copyright\ [year] by the author(s).
+Permission granted to INCOSE to publish and use.
+
+\newpage
+
+\section{Abstract}
+This document presents instructions for preparing a manuscript for INCOSE
+conferences. Please note that your submission will not appear in
+proceedings unless it conforms exactly to the required format. Please
+proofread your submissions carefully for typographical, spelling, or
+grammatical errors. We strongly encourage you to use this document as a
+template for developing your own manuscript.
+
+\section{Keywords}
+Provide a few keywords, separated by commas.
+
+\section{Introduction}
+This template will contain information on preparing the manuscript for
+INCOSE conferences. The remainder of this template will provide details on
+various formatting styles.
+
+\section{Paper Format}
+The paper size is letter, margins are 1" for top, bottom, left, and right
+margins. The acceptable paper length, including all exhibits and tables and
+excluding references, appendices, and table of contents should not exceed
+7,000 words and shall not be less than 2,000 words. Manuscripts that do not
+meet this requirement will be returned to the authors for editing or
+rejected. We recommend that you use this template directly when writing your
+manuscript.
+
+\section{File Naming Convention}
+For first submission, name your file as abbreviated title-V1.pdf, e.g.,
+widgetmagic-V1.pdf; for subsequent submissions edit the version number to
+V2, V3, etc.; e.g., widgetmagic-V2.pdf. Do not put your name anywhere in the
+file, including the name of the file.
+
+\section{Cover Page}
+Cover pages must be uploaded separately from your paper. Please use the
+template provided on the INCOSE website.
+
+\section{Type, Font, and Text Body}
+The manuscript should be prepared in 11 pt Georgia, 1.5 line-spaced, with 1"
+top, bottom, left, and right margins. Use this class's default text style
+for body copy, and the corresponding heading commands for headings and
+subheadings. Avoid unnecessary capitalization. Do not use quotations except
+for quotes, instead consider using italics when highlighting a concept. All
+continuing text should be fully justified. Left justify headings and
+subheadings.
+
+\textbf{Sample text:}
+
+INCOSE curates authoritative systems engineering knowledge---peer-reviewed
+journals, practitioner features, symposium proceedings, standards and
+guides, and practical toolkits. Whether you're researching, teaching, or
+delivering complex programs, our library helps you plan, build, integrate,
+and sustain systems with confidence.
+
+\subsection{Font Specifications}
+\begin{itemize}
+  \item Heading 1: Aptos ExtraBold, size 18, UPPERCASE
+  \item Heading 2: Aptos SemiBold, size 16
+  \item Heading 3: Aptos, size 14
+  \item Text: Georgia, size 11, 1.5-line spacing
+  \item Color: \#13498B is the color specifically for International
+        Symposium papers. DO NOT CHANGE.
+\end{itemize}
+\emph{Note: Georgia and Aptos are Microsoft fonts and are not included in
+this template. Copy the font files from the \texttt{fonts/} folder of the INCOSE
+template download into the \texttt{fonts/} folder of this template, with
+the file names listed at the top of \texttt{incoseis.cls}.
+Without them, the class uses Latin Modern for the body text and TeX Gyre
+Heros for headings.}
+
+\subsection{Language}
+INCOSE publications use US English spelling and conventions. Authors should
+use the Oxford (serial) comma. Dates should be written in day month year
+format (e.g., 19 August 2026). Times should use the 24-hour clock (e.g.,
+09:30 or 15:45). Unless otherwise specified in this template, follow APA
+7th edition for general grammar, punctuation, capitalization, numbers, and
+other editorial conventions. Where this template provides specific
+requirements, the INCOSE requirements take precedence.
+
+\subsection{Footnotes}
+Footnotes should not be used.
+
+\subsection{Page Numbers}
+Page numbers are already included in the footer via this class. Do not make
+any changes to the page numbers.
+
+\section{Header and Footer}
+The footer will be different for the first page, which is the (separate)
+cover page. Do not make any changes to the footers. Do not add any headers.
+Authors' last names should not be added to the header and footer.
+
+\subsection{Headings and Subheadings}
+Please limit the headings and subheadings level to three levels (this
+template is formatted for only these three levels). Heading 1, Heading 2,
+and Heading 3 are left justified and correspond to \verb|\section|,
+\verb|\subsection|, and \verb|\subsubsection| respectively -- do not format
+headings manually. When starting a new heading, use the corresponding
+command rather than bold/large body text, so the correct style is always
+applied.
+
+\section{Major Section Headings (Heading 1)}
+Major section headings (first level) occupy a single line alone, 18 pt,
+Aptos ExtraBold font, and are entirely uppercase. An example of a first
+level heading is above.
+
+\subsection{Second Level Subheading (Heading 2)}
+Second level subheadings are left aligned, 16 pt, Aptos SemiBold font, and
+occupy a single line alone. Capitalize main words. An example of a second
+level subheading is above.
+
+\subsubsection{Third Level Subheading (Heading 3)}
+Third level subheadings occupy a single line alone and are left aligned,
+14 pt, Aptos font. Capitalize main words. An example of a third level
+subheading is above.
+
+\section{Specific Section Instructions}
+This section describes specific instructions for page layouts, exhibits,
+and special sections.
+
+\subsection{Paper Title}
+The first page shall contain the title with main words capitalized, left
+aligned, and across the entire page.
+
+\subsection{Author's Identifying Information}
+Author name(s) and affiliation should only be added to the cover page. Do
+not add to the paper itself. Contact information is optional, but should be
+added to the Biography section at the end of the paper.
+
+\subsection{Biography}
+For the initial paper submission, do not include this section. For the
+final paper submission, provide a short biography (50 to 100 words) of each
+author. Including contact information is optional. A small headshot may be
+included with each biography. The photo's resolution should be at least
+300 dpi. The photo size should be approximately 1" x 1.5" or 25 mm x 38 mm.
+See the Biography section at the end of this template for the layout.
+
+\section{Manuscript Structure}
+The manuscript should include at least the following sections: abstract,
+introduction, text body, conclusions, and references. Acknowledgement of
+funding support and/or any other kind of assistance should be contained in
+an Acknowledgements section located immediately before the References.
+
+\subsection{Tables, Figures, and Captions}
+Number figures consecutively, and place within the body of the text. A
+period should follow the figure number. The caption of each figure should
+follow the heading and figure number and be followed by a period. Figure
+titles and legends should be placed \emph{below} the figure itself, bold,
+centered, in the heading font, size 11.
+
+Figures themselves should be centered. Try to avoid boxing figures but, if
+necessary, use a border as shown in Figure~\ref{fig:with-border}. Cite each
+figure in the text before it appears. Use portrait layout always unless it
+is absolutely necessary to use landscape layout. As an example,
+Figure~\ref{fig:no-border} and Figure~\ref{fig:with-border} show how to
+format a figure with or without a box.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=3.5in]{figure1.png}
+  \caption{Example Figure Without Border}
+  \label{fig:no-border}
+\end{figure}
+
+\begin{figure}[H]
+  \centering
+  \fbox{\includegraphics[width=3.5in]{figure2.png}}
+  \caption{Example Figure With Border}
+  \label{fig:with-border}
+\end{figure}
+
+Tables should follow the example of Table~\ref{tab:sections} below.
+
+\begin{table}[H]
+  \centering
+  \headingfont
+  \begin{tabular}{C{0.28\linewidth}C{0.55\linewidth}}
+    \rowcolor{incosetablehead}
+    \tablehead{Sections} & \tablehead{Definitions} \\
+    Abstract & Purpose, scope, and main results and conclusions \\
+    Introduction & Problem or issue, background, and reason for the study \\
+    Text Body & Methodology, analysis, or other value-added process \\
+    Conclusions & Summary in layman's terms of the result of this study \\
+    Recommendations & Specific steps to follow as a result of this study \\
+    Acknowledgements & Note funding support and/or other assistance \\
+    References & Published sources of information used in support of this study \\
+  \end{tabular}
+  \caption{Typical Sections of Your Paper}
+  \label{tab:sections}
+\end{table}
+% Typeset the table here, before the text that follows.
+\FloatBarrier
+
+Excessive white space should be avoided. Some white space at the bottom of
+a column is acceptable if it precedes a figure or new section heading.
+Table~\ref{tab:sections} is an example of where such white space appears to
+be logical, as the caption must be below the table (or figure). If
+possible, tables and figures should be placed at the top of the page.
+
+\subsection{Mathematical Notations and Equations}
+Each displayed equation should be preceded and followed by a single blank
+line. Display only the most important equations, and number the equations
+referenced in the text. Within the display, enclose the equation number in
+parentheses and center it. Equation~\incoseeqref{eq:example} is shown below.
+
+\begin{incoseequation}\label{eq:example}
+$Y = \bar{X} + 3\dfrac{\sigma}{\sqrt{n}}$
+\end{incoseequation}
+
+\subsection{References and Citations}
+INCOSE International Symposium papers use the American Psychological
+Association (APA) 7th edition style for in-text citations and reference
+lists. Citations and references must comply with the APA reference style.
+For the initial paper submission, do not include title or author
+information in reference to previous work by the paper's own author.
+Include full reference information for the final paper submission.
+
+References should be complete, clear, styled as shown below, and listed
+alphabetically by author (chronologically for a particular author). Place
+the list of references at the end of the paper, on its own page, separated
+by a page break -- the \verb|\printincosereferences| command in this
+class does this automatically. The section should begin with the major heading
+References. Only references cited in the text should be included.
+
+Use American Psychological Association (APA) style of referencing for both
+in-text citation and reference list. For more information on APA style,
+please see the Basics of APA style tutorials:
+\url{https://apastyle.apa.org/style-grammar-guidelines/references/examples/conference-proceeding-references}.
+
+Another good source of information can be found at the Purdue Online
+Writing Lab: \url{https://owl.purdue.edu/owl/research_and_citation/apa_style/index.html}.
+
+Following APA style, in-text citation should be (Author, year) for any form
+of reference including journal articles, conference proceedings, books, and
+other forms of publications. Examples of in-text citation: \parencite{denton1996}
+for one author, \parencite{amos1980} for two authors, and
+\parencite{keating2000} for three or more authors. Note that for works with three or
+more authors, use ``et al.'' from the first citation onward.
+
+For the list of references at the end of the manuscript, following APA
+style, the reference should contain the author(s)' last name and initials,
+(year). Title of manuscript in sentence case (capitalize the first word,
+the first word after a colon or dash, and proper nouns). Publication title
+(e.g., journal title, conference name) in italics, volume(issue), pages.
+
+Please see the References section of this template for more information.
+Use hanging indentation (0.5") to distinguish individual entries; do not
+insert blank lines between references.
+
+In the Reference list of this template, the first reference is a website,
+the second reference is a book, the third reference is a refereed journal
+article, the fourth reference is a printed proceeding from a conference,
+the fifth reference is a conference proceeding on CD-ROM, and the last
+reference is a website.
+
+If you are using word processing or reference-management software that has
+a citation and referencing capability, we recommend using it; however, care
+should be taken in checking the correctness and accuracy of such citations
+and references. \emph{Note: if you have a reference manager, use APA 7th
+edition.}
+
+\subsection{Highlighting Text or Citations}
+\begin{incosehighlight}
+Text of this category must be italicized, justified, and have 0.5-inch
+margins all around. This ensures that important material is highlighted,
+facilitating meaning conveyance.
+\end{incosehighlight}
+
+\subsection{Recommendations}
+We strongly encourage you to use this document as a template for
+developing your own manuscript.
+
+%% --------------------------------------------------------------------------
+%% References -- own page, hanging indent, no blank lines between entries
+%% --------------------------------------------------------------------------
+% The remaining examples are not cited in the text; \nocite lists them.
+\nocite{apa2020,pricewilkin2002,purdue2025}
+\printincosereferences
+
+%% --------------------------------------------------------------------------
+%% Biography -- final submission only
+%% --------------------------------------------------------------------------
+\newpage
+\section{Biography}
+
+\biography{Author Name}{Provide a short biography of the author and any
+contact information.}
+
+\biography{Author Name}{Provide a short biography of the author and any
+contact information.}
+
+\biography{Author Name}{Provide a short biography of the author and any
+contact information.}
+
+\end{document}
