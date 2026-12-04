@@ -1,5 +1,11 @@
 # INCOSE IS LaTeX Template with BibTeX References (Non-Official)
 
+[![Open in Overleaf](<https://img.shields.io/badge/Open%20in-Overleaf-47A141?style=for-the-badge&logo=overleaf&logoColor=white>)](https://www.overleaf.com/docs?snip_uri=https%3A%2F%2Fcodeload.github.com%2Fbankh%2FINCOSE-IS-LaTeX-Template%2Fzip%2Frefs%2Fheads%2Fmain&engine=xelatex&main_document=main.tex)
+
+- **Open in Overleaf** copies this template into a new project in your own Overleaf account, ready to edit. It compiles with XeLaTeX and biber and shows the PDF preview right away.
+
+The Georgia and Aptos fonts are not part of this repository, so Overleaf uses Latin Modern and TeX Gyre Heros until you upload the font files to `fonts/` (see Build).
+
 <p align="center">
   <img src="preview/page-1.png" width="30%" alt="Page 2: headings, body text and lists">
    
